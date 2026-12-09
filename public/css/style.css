@@ -1,0 +1,30 @@
+body { margin: 0; font-family: sans-serif;
+  background: #f6f5f2; }
+main { max-width: 860px; margin: 2rem auto;
+  padding: 0 1rem; }
+ 
+.topbar { display: flex; align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.5rem; background: #00d88c; }
+.topbar h1 { margin: 0; font-size: 1.3rem; }
+.topbar a { color: #000; margin-left: 1rem;
+  font-weight: 600; }
+.footer { text-align: center; padding: 2rem;
+  color: #555; }
+.form { display: flex; flex-direction: column;
+  gap: 0.4rem; max-width: 420px; }
+.form input, .form select, .form textarea {
+  padding: 0.5rem; }
+.form button { margin-top: 0.8rem; border: 0;
+  padding: 0.6rem; background: #00d88c; }
+.check { display: flex; gap: 0.5rem; }
+.errors { background: #ffd9cd; padding: 0.6rem 1.5rem; }
+ 
+.specimens { list-style: none; padding: 0;
+  display: grid; gap: 0.8rem; }
+.specimen { background: #fff; padding: 0.8rem 1rem;
+  border-left: 6px solid #84fbbf; }
+.sev-grave { border-left-color: #e3f568; }
+.sev-crítico { border-left-color: #fe8b66; }
+.solved { color: #08724e; }  .open { color: #a33a16; }
+.empty { font-style: italic; }
