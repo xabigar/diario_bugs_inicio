@@ -1,0 +1,22 @@
+<%- include('../partials/header', { title: "Registro" }) %>
+<div class="container">
+  <h2>Crear cuenta</h2>
+  <%- include('../partials/errors') %>
+
+  <form class="form" method="POST" action="/auth/register" novalidate>
+    <label for="name">Nombre</label>
+    <input id="name" type="text" name="name" value="<%= old.name || '' %>">
+ 
+    <label for="email">Email</label>
+    <input id="email" type="email" name="email" value="<%= old.email || '' %>">
+ 
+    <label for="password">Contraseña</label>
+    <input id="password" type="password" name="password">
+ 
+    <label for="confirmPassword">Confirmar contraseña</label>
+    <input id="confirmPassword" type="password" name="confirmPassword">
+ 
+    <button type="submit">Crear cuenta</button>
+  </form>
+</div>
+<%- include('../partials/footer') %>

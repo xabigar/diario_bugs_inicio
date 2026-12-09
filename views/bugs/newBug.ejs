@@ -1,0 +1,25 @@
+<%- include('../partials/header', { title: 'Nuevo Bug' }) %>
+<%- include('../partials/errors') %>
+<form class="form" method="POST" action="/bugs/new" novalidate>
+  <label for="title">Título</label>
+  <input id="title" type="text" name="title" value="<%= old.title || '' %>">
+ 
+  <label for="description">Descripción</label>
+  <textarea id="description" name="description" rows="5"><%= old.description || '' %></textarea>
+ 
+  <label for="severity">Gravedad</label>
+  <select id="severity" name="severity">
+    <% ['leve', 'grave', 'crítico'].forEach(s => { %>
+      <option value="<%= s %>" <% if (old.severity === s) { %>selected<% } %>>
+        <%= s %>
+      </option>
+    <% }) %>
+  </select>
+ 
+  <label class="check">
+    <input type="checkbox" name="solved" <% if (old.solved) { %>checked<% } %>>
+    Está resuelto
+  </label>
+ 
+  <button type="submit">Guardar bug</button>
+</form>

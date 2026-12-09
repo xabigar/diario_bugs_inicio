@@ -1,0 +1,20 @@
+<%- include('../partials/header', { title: 'Mis Bugs' }) %>
+<h2>Mis bugs</h2>
+<% if (bugs.length === 0) { %>
+  <p class="empty">Todavía no has registrado ningún bug. ¡Enhorabuena!</p>
+<% } else { %>
+  <ol class="specimens">
+    <% bugs.forEach(bug => { %>
+      <li class="specimen sev-<%= bug.severity %>">
+        <h3><%= bug.title %></h3>
+        <span class="severity"><%= bug.severity %></span>
+        <time><%= bug.date.toLocaleDateString('es') %></time>
+        <% if (bug.solved) { %>
+          <span class="solved">Resuelto</span>
+        <% } else { %>
+          <span class="open">Sin resolver</span>
+        <% } %>
+      </li>
+    <% }) %>
+  </ol>
+<% } %>

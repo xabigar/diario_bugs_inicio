@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title><%= titulo %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1><%= titulo %></h1>
+  <nav>
+    <% if (userId) { %>
+      <a href="/bugs/mine">Mis bugs</a>
+      <a href="/bugs/new">Nuevo bug</a>
+      <a href="/auth/logout">Cerrar sesión</a>
+    <% } else { %>
+      <a href="/auth/register">Registrarse</a>
+      <a href="/auth/login">Iniciar sesión</a>
+    <% } %>
+  </nav>
+</header>
+<main>
